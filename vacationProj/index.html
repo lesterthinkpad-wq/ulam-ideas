@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anong Ulam? | Home</title>
+    <!-- 1. Shared Styles (Nav & Footer) -->
+    <link rel="stylesheet" href="shared-style.css" />
+    <!-- 2. Home Page Specific Styles -->
+    <link rel="stylesheet" href="index-style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR (Shared HTML Structure) -->
+    <nav class="navbar">
+      <div class="logo">Anong<span>Ulam</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="generator.html">Generator</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Nahihirapan mag-isip ng uulamin?</h1>
+        <p>One click, and we'll decide for you!</p>
+        <button class="btn-main" onclick="location.href = 'generator.html'">
+          Generate Ulam
+        </button>
+      </div>
+    </header>
+
+    <!-- CATEGORIES SECTION -->
+    <section class="featured">
+      <h2>Our Categories</h2>
+      <div class="card-container">
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-drumstick-bite"></i></div>
+          <h3>Meat Lovers</h3>
+          <p>Chicken and Pork recipes for your protein fix.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-fish"></i></div>
+          <h3>Fresh Fish</h3>
+          <p>Healthy and delicious seafood options.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-leaf"></i></div>
+          <h3>Veggie Delights</h3>
+          <p>Nutritious and budget-friendly vegetable dishes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER (Shared HTML Structure) -->
+    <footer><p>&copy; 2024 Anong Ulam Group. All rights reserved.</p></footer>
+  </body>
+</html>
